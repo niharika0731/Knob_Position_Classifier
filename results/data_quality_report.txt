@@ -1,0 +1,64 @@
+
+KNOB POSITION CLASSIFIER
+MEMBER 3 - DATA QUALITY REPORT
+
+1. DATASET GENERATION
+
+A simulated dataset was generated using Python.
+The dataset contains 600 ADC readings.
+
+LOW class  : 200 readings
+MID class  : 200 readings
+HIGH class : 200 readings
+
+The ADC range used is 0 to 4095.
+
+2. DATASET VALIDATION
+
+Total records       : 600
+Missing values      : 0
+Duplicate rows      : 48
+Invalid ADC values  : 0
+Invalid labels      : 0
+
+All three classes contain 200 readings each.
+
+3. DATA ANALYSIS
+
+Overall minimum ADC value : 1
+Overall maximum ADC value : 4092
+Overall average ADC value : 2042.90
+
+LOW class average  : 677.170
+MID class average  : 2020.190
+HIGH class average : 3431.345
+
+4. DATA VISUALIZATION
+
+The following graphs were generated:
+
+- class_distribution.png
+- adc_distribution.png
+
+5. TOOLS AND TECHNOLOGIES
+
+- Python
+- Pandas
+- Matplotlib
+- VS Code
+
+6. IMPORTANT NOTE
+
+The current dataset contains simulated readings
+generated using Python. These are not actual
+potentiometer readings collected from an ESP32.
+
+When hardware becomes available, real sensor
+readings must be collected and analysed to
+validate the system under actual conditions.
+
+7. CONCLUSION
+
+The dataset generation, validation, analysis,
+and visualization stages were completed
+successfully by Member 3.
